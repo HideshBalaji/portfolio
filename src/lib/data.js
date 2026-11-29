@@ -17,39 +17,6 @@ export const profile = {
 
 export const projects = [
   {
-    id: 'rag',
-    visual: 'rag',
-    title: 'Career guidance with RAG',
-    kind: 'AI web app',
-    date: 'Sept 2024 – Mar 2025',
-    description:
-      'Reads a resume, pulls out skills with spaCy, and ranks job titles using TF-IDF and cosine similarity. It then runs Google Jobs searches through SerpApi, matching a person against more than 1,000 job titles and returning the top five.',
-    tags: ['React', 'Flask', 'REST API', 'Ollama (Mistral, Gemma)', 'SQLite', 'spaCy'],
-    links: [
-      {
-        label: 'Source on GitHub',
-        href: 'https://github.com/HideshBalaji/Enhanced-Career-Guidance-using-RAG',
-      },
-      { label: 'Read the paper', href: 'https://doi.org/10.1109/ICICT64420.2025.11005166' },
-    ],
-  },
-  {
-    id: 'skinnapp',
-    visual: 'scan',
-    title: 'Skinnapp',
-    kind: 'Android app for skin disease identification',
-    date: 'Nov 2024',
-    description:
-      'Identifies skin diseases and skin cancer from a photo, using a TensorFlow Lite model trained on the HAM10000 dataset. Deep-learning analysis runs in real time, inside a Kotlin app with a Fragment-based UI.',
-    tags: ['Kotlin', 'Android Studio', 'TensorFlow Lite'],
-    links: [
-      {
-        label: 'Source on GitHub',
-        href: 'https://github.com/HideshBalaji/Mobile-Application-Development-Project',
-      },
-    ],
-  },
-  {
     id: 'bench',
     visual: 'bench',
     title: 'pandas vs Polars',

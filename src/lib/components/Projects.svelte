@@ -8,15 +8,14 @@
   <Vinyl record={vinyls.nirvana} peek="right" style="--top: 44px; --right: 84px; --tilt: -6deg" />
   <h2 class="section-title">things i've built</h2>
   <p class="section-note">
-    Three projects, mostly where web development meets machine learning. The drawings are sketches
-    of how each one works.
+    Projects I've built outside of work. Each drawing is a sketch of how the project works.
   </p>
 
-  <ul class="grid">
+  <ul class="grid" class:single={projects.length === 1}>
     {#each projects as project, i (project.id)}
       <li class="project paper">
         <span class="tape" style="rotate: {i % 2 ? 3 : -3}deg; left: {i % 2 ? 62 : 38}%"></span>
-        <ProjectVisual kind={project.visual} />
+        <div class="shot"><ProjectVisual kind={project.visual} /></div>
 
         <div class="body">
           <h3>{project.title}</h3>
@@ -129,9 +128,31 @@
     background: var(--hi);
   }
 
+  /* a lone project gets one wide card: drawing on the left, write-up beside it */
+  .grid.single {
+    grid-template-columns: 1fr;
+  }
+  .single .project {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+    padding-bottom: 12px;
+  }
+  .single .body {
+    padding: 6px 12px 10px;
+  }
+
   @media (max-width: 760px) {
     .grid {
       grid-template-columns: 1fr;
+    }
+    .single .project {
+      display: flex;
+      padding-bottom: 20px;
+    }
+    .single .body {
+      padding: 16px 8px 0;
     }
   }
 </style>

@@ -6,7 +6,7 @@
 <section class="section column" id="paper">
   <Vinyl record={vinyls.blonde} peek="up" style="--top: 236px; --right: 14px; --tilt: 8deg" />
   <h2 class="section-title">in print</h2>
-  <p class="section-note">One conference paper so far, written from the career guidance project.</p>
+  <p class="section-note">One conference paper so far.</p>
 
   <article class="clipping paper">
     <span class="tape" style="left: 12%; rotate: -24deg; top: -6px; width: 78px"></span>
