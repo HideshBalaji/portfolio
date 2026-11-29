@@ -17,6 +17,26 @@ export const profile = {
 
 export const projects = [
   {
+    id: 'tui-clock',
+    visual: 'clock',
+    title: 'tui-clock',
+    kind: 'Terminal clock',
+    date: '',
+    description:
+      'A clock for the terminal, full-screen or tucked in the corner of every shell. The corner mode runs your shell inside it, the way tmux does, and draws the time on top, even over vim. Colours, 12/24-hour time, date formats and the digit style are all set in one config file. Ships through Homebrew, Scoop and crates.io.',
+    tags: ['Rust', 'Ratatui', 'PTY', 'CLI', 'GitHub Actions'],
+    links: [
+      {
+        label: 'Source on GitHub',
+        href: 'https://github.com/HideshBalaji/tui-clock',
+      },
+      {
+        label: 'crates.io',
+        href: 'https://crates.io/crates/tui-clock',
+      },
+    ],
+  },
+  {
     id: 'log',
     visual: 'log',
     title: 'Log',

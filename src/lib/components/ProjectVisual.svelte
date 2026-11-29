@@ -31,6 +31,17 @@
     <text class="label tag" x="55" y="117.5" text-anchor="middle">noted</text>
     <text class="label" x="22" y="156">/stats</text>
     <text class="hand big" x="298" y="156" text-anchor="end">12-day streak</text>
+  {:else if kind === 'clock'}
+    <!-- an ordinary shell session with the clock drawn over the top corner -->
+    <rect x="186" y="14" width="120" height="22" rx="2" fill="none" stroke="var(--hi)" />
+    <text class="label tag" x="246" y="29" text-anchor="middle">Sun 29 Nov 14:05</text>
+    <text class="label bright" x="22" y="58">$ tui-clock install</text>
+    <text class="label" x="34" y="76">added block to ~/.zshrc</text>
+    <text class="label bright" x="22" y="96">$ cargo test</text>
+    <text class="label" x="34" y="114">test result: ok</text>
+    <text class="label bright" x="22" y="134">$</text>
+    <rect x="34" y="125" width="7" height="12" fill="var(--screen-ink)" />
+    <text class="hand big" x="298" y="162" text-anchor="end">in every terminal</text>
   {/if}
 </svg>
 
