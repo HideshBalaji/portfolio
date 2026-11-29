@@ -17,6 +17,22 @@ export const profile = {
 
 export const projects = [
   {
+    id: 'log',
+    visual: 'log',
+    title: 'Log',
+    kind: 'Journal bot for Discord',
+    date: '',
+    description:
+      'A digital journal that lives in Discord. DM the bot or use /jot, and each entry is filed under the right day in your own timezone, tagged and searchable. It tracks streaks and moods, sends weekly recaps and a nightly reminder with a writing prompt, and exports everything to Markdown.',
+    tags: ['TypeScript', 'Node.js', 'discord.js', 'SQLite'],
+    links: [
+      {
+        label: 'Source on GitHub',
+        href: 'https://github.com/HideshBalaji/Log',
+      },
+    ],
+  },
+  {
     id: 'bench',
     visual: 'bench',
     title: 'pandas vs Polars',
